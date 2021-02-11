@@ -11,17 +11,16 @@ Folder `{type_experiment}`, where `type_experiment` is the name of the experimen
 ### Subfolders
 A series of subfolders named:
 ```python 
-dataset-{type_data}_tasks-{task_name}_cluster-{n_cluster}_states-{n_state}_batches-{n_batch}_reps-{n_rep}_fwhm-{fwhm}
+dataset-{data}_tasks-{task}_cluster-{n_cluster}_states-{n_state}_batches-{n_batch}_reps-{n_rep}_fwhm-{fwhm}
 ```
 
 where:
- * `type_experiment` is the name of the experiment 
 
- * `type_data` is the name of the cneuromod dataset, in:
+ * `data` is the name of the cneuromod dataset, in:
 ```python 
 ['friends', 'movie10', 'hcptrt']
 ```
- * `task_name` is the name of the task, and depends on `type_experiment` 
+ * `task` is the name of the task, and depends on `type_experiment` 
    * for `friends-s01*`, in:
 ```python
 ['s01even', 's01odd']
