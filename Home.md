@@ -67,5 +67,20 @@ Where `subfolder` is the name of the subfolder described above, `subject` is a s
 
 Where `subfolder` is the name of the subfolder described above, `subject` is a subject id (`sub-01` to `sub-06`), and `type_experiment` is described in the first paragraph. This hdf5 file has an attribute `'inter'` then a list of subject ids attribute, and then a list of file names corresponding to different runs of that subject. The variable is a 3D numpy array with a R2 brain map in standard space. 
 
+#### parcellation model 
+```python
+{subject}_{subfolder}_{type_experiment}.pickle
+```
+a pickled model generated using `dypac_masker`. 
 
+### Other atlases
+Additional r2 maps generated for pre-generated atlases are saved in an additional subfolder `other_atlases`. It contains a series of files:
+```python 
+{atlas}_fwhm-{fwhm}_r2_score.hdf5
+``` 
+where `atlas` is the name of one of the following atlases:
+```python 
+['difumo256', 'difumo512', 'difumo1024', 'mist197', 'mist444', 'schaefer', 'smith'] 
+```
+This hdf5 file has a list of subject ids attribute, then a list of file names corresponding to different runs of that subject. The variable is a 3D numpy array with a R2 brain map in standard space. 
 
