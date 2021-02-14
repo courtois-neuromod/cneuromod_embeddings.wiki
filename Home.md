@@ -54,6 +54,12 @@ where:
  
 ### Files 
 
+#### Intra-subject 
+```python
+{subject}_{subfolder}_{type_experiment}_r2_scores.hdf5
+```
+Where `subfolder` is the name of the subfolder described above, `subject` is a subject id (`sub-01` to `sub-06`), and `type_experiment` is described in the first paragraph. This hdf5 file has an attribute `'validation'` and then a list of file names corresponding to different runs of that subject. The variable is a 3D numpy array with a R2 brain map in standard space. 
+
 #### Inter-subject 
 ```python
 {subject}_{subfolder}_{type_experiment}_inter_r2_scores.hdf5
