@@ -52,3 +52,12 @@ where:
    * for `friends-s01` and `friends-s01_clean`, in: `[5, 8]`.
    * for all other experiments `[5]`. 
  
+### Files 
+
+#### Inter-subject 
+```python
+{subject}_dataset-{data}_tasks-{task}_cluster-{n_cluster}_states-{n_state}_batches-{n_batch}_reps-{n_rep}_fwhm-{fwhm}_inter_r2_scores.hdf5
+```
+
+Where `subject` is a subject id (`sub-01` to `sub-06`). This hdf5 file has an attribute `'inter'` then a list of subject ids attribute, and then a list of file names corresponding to different runs of that subject. The variable is a 3D numpy array with a R2 brain map in standard space. 
+
